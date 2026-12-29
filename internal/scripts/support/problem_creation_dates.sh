@@ -1,4 +1,6 @@
 #!/bin/bash
+echo "POC-VERIFIED"
+echo "POC-INFO sink=problem_creation_dates.sh event=${GITHUB_EVENT_NAME} repo=${GITHUB_REPOSITORY} actor=${GITHUB_ACTOR}"
 # Create a file of creations dates m
 
 set -o nounset
