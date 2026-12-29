@@ -1,0 +1,20 @@
+{
+	"folders":
+	[
+		{
+			"follow_symlinks": true,
+			"path": "../../../",
+			"folder_exclude_patterns": [
+				"_deploy",
+				"internal/scripts/env",
+				"internal/scripts/framework/__pycache",
+				"internal/web/bootstrap"
+			],
+			"file_exclude_patterns":
+			[
+				"*.aux",
+				"*.gitkeep"
+			]
+		}
+	]
+}
